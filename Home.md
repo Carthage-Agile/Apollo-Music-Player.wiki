@@ -1,0 +1,1 @@
+Salutations fine user! Welcome to the Apollo Music player README! This little nugget of joy is our feature rich mpd based music player with a front end gui. The development environment for this project is based around the 'agile' workflow. There are two sections to this project- the Back End and the Front End, and each have their own important part to play.
